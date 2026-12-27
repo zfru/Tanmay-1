@@ -5,10 +5,10 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "type": "editor-browser",
-            "request": "launch",
-            "name": "Open <!DOCTYPE html>.html",
-            "url": "file:///home/Tanmay/Desktop/Github/Tanmay-1/%3C%21DOCTYPE%20html%3E.html"
-        }
-    ]
+             "type": "editor-browser",
+      ""request": "launch",
+      "name": "Open Task2.html",
+      "url": "file://${workspaceFolder}/Task2/Task2.html"
+    }
+  ]
 }
