@@ -1,0 +1,64 @@
+<! DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Tanmay Kumar's Personal Profile </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <!-- Header and navigation bar -->
+    <header>
+        <h1> Tanmay Kumar </h1>
+        <p class="tagline"> New to web development, but eager to learn and grow! </p>
+        <p class="tagline"> 1st Year Computer Science Student</p>
+        <nav>
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>  
+    <!--content area-->
+    <main>
+        <section id="about" class="card">
+            <h2><b>About Me</b></h2>
+            <img src="tanmay.jpeg" alt="Tanmay Kumar" class="profile-pic">
+            <p>My name is Tanmay Kumar, and I am working on developing my web development skills.</p>
+        </section>
+        <section id="skills" class="card">
+            <h2><b>My skills</b></h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Linux</li>
+                <li>Python</li>
+            </ul>
+        </section>
+        <section id="contact">
+            <h2><b>Contact Me @</b></h2>
+            <form action="#" method="post">
+                <label for="name">Name:</label>
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Enter your message" required></textarea>
+                </div>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Tanmay Kumar. Built with HTML and CSS.</p>
+    </footer>
+</body>
+</html>     
